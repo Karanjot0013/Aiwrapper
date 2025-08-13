@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+requests
+beautifulsoup4
+sentence-transformers
+torch
+numpy
+python-dotenv
+google-generativeai
